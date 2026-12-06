@@ -1,8 +1,8 @@
 # The World on Sunday — 6 December 2026
 
-[![news-image-20261206](https://img.shields.io/badge/make.fun-news--image--20261206-orange)](https://make.fun/bounty/news-image-20261206)
-[![entry](https://img.shields.io/badge/entry-main.py-blue)](https://make.fun/bounty/news-image-20261206)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/moonku-ai/news-image-20261206-v1/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/moonku-ai/news-image-20261206-v1/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 Sums up Sunday 6 December 2026's world news in one 1024×1024 image:
 the Fort Hood firing-squad execution, the Fujian tunnel fire, the Gulf
